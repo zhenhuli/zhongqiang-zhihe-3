@@ -1,0 +1,13 @@
+[
+  {
+    "id": "appt_1777981215162_cynslg82f",
+    "userId": "user_1777981205983_bc5sun",
+    "doctorId": "doc1",
+    "scheduleId": "sched_doc1_2026-05-07",
+    "timeSlotId": "ts2",
+    "date": "2026-05-07",
+    "time": "08:30-09:00",
+    "status": "active",
+    "createdAt": "2026-05-05T11:40:15.162Z"
+  }
+]

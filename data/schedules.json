@@ -1,0 +1,1325 @@
+[
+  {
+    "id": "sched_doc1_2026-05-05",
+    "doctorId": "doc1",
+    "date": "2026-05-05",
+    "timeSlots": [
+      {
+        "id": "ts1",
+        "startTime": "08:00",
+        "endTime": "08:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts2",
+        "startTime": "08:30",
+        "endTime": "09:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts3",
+        "startTime": "09:00",
+        "endTime": "09:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts4",
+        "startTime": "09:30",
+        "endTime": "10:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts5",
+        "startTime": "10:00",
+        "endTime": "10:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts6",
+        "startTime": "14:00",
+        "endTime": "14:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts7",
+        "startTime": "14:30",
+        "endTime": "15:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts8",
+        "startTime": "15:00",
+        "endTime": "15:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      }
+    ]
+  },
+  {
+    "id": "sched_doc3_2026-05-05",
+    "doctorId": "doc3",
+    "date": "2026-05-05",
+    "timeSlots": [
+      {
+        "id": "ts1",
+        "startTime": "08:00",
+        "endTime": "08:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts2",
+        "startTime": "08:30",
+        "endTime": "09:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts3",
+        "startTime": "09:00",
+        "endTime": "09:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts4",
+        "startTime": "09:30",
+        "endTime": "10:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts5",
+        "startTime": "10:00",
+        "endTime": "10:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts6",
+        "startTime": "14:00",
+        "endTime": "14:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts7",
+        "startTime": "14:30",
+        "endTime": "15:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts8",
+        "startTime": "15:00",
+        "endTime": "15:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      }
+    ]
+  },
+  {
+    "id": "sched_doc5_2026-05-05",
+    "doctorId": "doc5",
+    "date": "2026-05-05",
+    "timeSlots": [
+      {
+        "id": "ts1",
+        "startTime": "08:00",
+        "endTime": "08:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts2",
+        "startTime": "08:30",
+        "endTime": "09:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts3",
+        "startTime": "09:00",
+        "endTime": "09:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts4",
+        "startTime": "09:30",
+        "endTime": "10:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts5",
+        "startTime": "10:00",
+        "endTime": "10:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts6",
+        "startTime": "14:00",
+        "endTime": "14:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts7",
+        "startTime": "14:30",
+        "endTime": "15:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts8",
+        "startTime": "15:00",
+        "endTime": "15:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      }
+    ]
+  },
+  {
+    "id": "sched_doc2_2026-05-06",
+    "doctorId": "doc2",
+    "date": "2026-05-06",
+    "timeSlots": [
+      {
+        "id": "ts1",
+        "startTime": "08:00",
+        "endTime": "08:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts2",
+        "startTime": "08:30",
+        "endTime": "09:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts3",
+        "startTime": "09:00",
+        "endTime": "09:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts4",
+        "startTime": "09:30",
+        "endTime": "10:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts5",
+        "startTime": "10:00",
+        "endTime": "10:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts6",
+        "startTime": "14:00",
+        "endTime": "14:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts7",
+        "startTime": "14:30",
+        "endTime": "15:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts8",
+        "startTime": "15:00",
+        "endTime": "15:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      }
+    ]
+  },
+  {
+    "id": "sched_doc4_2026-05-06",
+    "doctorId": "doc4",
+    "date": "2026-05-06",
+    "timeSlots": [
+      {
+        "id": "ts1",
+        "startTime": "08:00",
+        "endTime": "08:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts2",
+        "startTime": "08:30",
+        "endTime": "09:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts3",
+        "startTime": "09:00",
+        "endTime": "09:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts4",
+        "startTime": "09:30",
+        "endTime": "10:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts5",
+        "startTime": "10:00",
+        "endTime": "10:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts6",
+        "startTime": "14:00",
+        "endTime": "14:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts7",
+        "startTime": "14:30",
+        "endTime": "15:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts8",
+        "startTime": "15:00",
+        "endTime": "15:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      }
+    ]
+  },
+  {
+    "id": "sched_doc6_2026-05-06",
+    "doctorId": "doc6",
+    "date": "2026-05-06",
+    "timeSlots": [
+      {
+        "id": "ts1",
+        "startTime": "08:00",
+        "endTime": "08:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts2",
+        "startTime": "08:30",
+        "endTime": "09:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts3",
+        "startTime": "09:00",
+        "endTime": "09:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts4",
+        "startTime": "09:30",
+        "endTime": "10:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts5",
+        "startTime": "10:00",
+        "endTime": "10:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts6",
+        "startTime": "14:00",
+        "endTime": "14:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts7",
+        "startTime": "14:30",
+        "endTime": "15:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts8",
+        "startTime": "15:00",
+        "endTime": "15:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      }
+    ]
+  },
+  {
+    "id": "sched_doc1_2026-05-07",
+    "doctorId": "doc1",
+    "date": "2026-05-07",
+    "timeSlots": [
+      {
+        "id": "ts1",
+        "startTime": "08:00",
+        "endTime": "08:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts2",
+        "startTime": "08:30",
+        "endTime": "09:00",
+        "maxCapacity": 5,
+        "remaining": 4
+      },
+      {
+        "id": "ts3",
+        "startTime": "09:00",
+        "endTime": "09:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts4",
+        "startTime": "09:30",
+        "endTime": "10:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts5",
+        "startTime": "10:00",
+        "endTime": "10:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts6",
+        "startTime": "14:00",
+        "endTime": "14:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts7",
+        "startTime": "14:30",
+        "endTime": "15:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts8",
+        "startTime": "15:00",
+        "endTime": "15:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      }
+    ]
+  },
+  {
+    "id": "sched_doc3_2026-05-07",
+    "doctorId": "doc3",
+    "date": "2026-05-07",
+    "timeSlots": [
+      {
+        "id": "ts1",
+        "startTime": "08:00",
+        "endTime": "08:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts2",
+        "startTime": "08:30",
+        "endTime": "09:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts3",
+        "startTime": "09:00",
+        "endTime": "09:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts4",
+        "startTime": "09:30",
+        "endTime": "10:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts5",
+        "startTime": "10:00",
+        "endTime": "10:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts6",
+        "startTime": "14:00",
+        "endTime": "14:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts7",
+        "startTime": "14:30",
+        "endTime": "15:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts8",
+        "startTime": "15:00",
+        "endTime": "15:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      }
+    ]
+  },
+  {
+    "id": "sched_doc5_2026-05-07",
+    "doctorId": "doc5",
+    "date": "2026-05-07",
+    "timeSlots": [
+      {
+        "id": "ts1",
+        "startTime": "08:00",
+        "endTime": "08:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts2",
+        "startTime": "08:30",
+        "endTime": "09:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts3",
+        "startTime": "09:00",
+        "endTime": "09:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts4",
+        "startTime": "09:30",
+        "endTime": "10:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts5",
+        "startTime": "10:00",
+        "endTime": "10:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts6",
+        "startTime": "14:00",
+        "endTime": "14:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts7",
+        "startTime": "14:30",
+        "endTime": "15:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts8",
+        "startTime": "15:00",
+        "endTime": "15:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      }
+    ]
+  },
+  {
+    "id": "sched_doc2_2026-05-08",
+    "doctorId": "doc2",
+    "date": "2026-05-08",
+    "timeSlots": [
+      {
+        "id": "ts1",
+        "startTime": "08:00",
+        "endTime": "08:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts2",
+        "startTime": "08:30",
+        "endTime": "09:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts3",
+        "startTime": "09:00",
+        "endTime": "09:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts4",
+        "startTime": "09:30",
+        "endTime": "10:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts5",
+        "startTime": "10:00",
+        "endTime": "10:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts6",
+        "startTime": "14:00",
+        "endTime": "14:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts7",
+        "startTime": "14:30",
+        "endTime": "15:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts8",
+        "startTime": "15:00",
+        "endTime": "15:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      }
+    ]
+  },
+  {
+    "id": "sched_doc4_2026-05-08",
+    "doctorId": "doc4",
+    "date": "2026-05-08",
+    "timeSlots": [
+      {
+        "id": "ts1",
+        "startTime": "08:00",
+        "endTime": "08:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts2",
+        "startTime": "08:30",
+        "endTime": "09:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts3",
+        "startTime": "09:00",
+        "endTime": "09:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts4",
+        "startTime": "09:30",
+        "endTime": "10:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts5",
+        "startTime": "10:00",
+        "endTime": "10:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts6",
+        "startTime": "14:00",
+        "endTime": "14:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts7",
+        "startTime": "14:30",
+        "endTime": "15:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts8",
+        "startTime": "15:00",
+        "endTime": "15:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      }
+    ]
+  },
+  {
+    "id": "sched_doc6_2026-05-08",
+    "doctorId": "doc6",
+    "date": "2026-05-08",
+    "timeSlots": [
+      {
+        "id": "ts1",
+        "startTime": "08:00",
+        "endTime": "08:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts2",
+        "startTime": "08:30",
+        "endTime": "09:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts3",
+        "startTime": "09:00",
+        "endTime": "09:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts4",
+        "startTime": "09:30",
+        "endTime": "10:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts5",
+        "startTime": "10:00",
+        "endTime": "10:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts6",
+        "startTime": "14:00",
+        "endTime": "14:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts7",
+        "startTime": "14:30",
+        "endTime": "15:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts8",
+        "startTime": "15:00",
+        "endTime": "15:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      }
+    ]
+  },
+  {
+    "id": "sched_doc1_2026-05-09",
+    "doctorId": "doc1",
+    "date": "2026-05-09",
+    "timeSlots": [
+      {
+        "id": "ts1",
+        "startTime": "08:00",
+        "endTime": "08:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts2",
+        "startTime": "08:30",
+        "endTime": "09:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts3",
+        "startTime": "09:00",
+        "endTime": "09:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts4",
+        "startTime": "09:30",
+        "endTime": "10:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts5",
+        "startTime": "10:00",
+        "endTime": "10:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts6",
+        "startTime": "14:00",
+        "endTime": "14:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts7",
+        "startTime": "14:30",
+        "endTime": "15:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts8",
+        "startTime": "15:00",
+        "endTime": "15:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      }
+    ]
+  },
+  {
+    "id": "sched_doc3_2026-05-09",
+    "doctorId": "doc3",
+    "date": "2026-05-09",
+    "timeSlots": [
+      {
+        "id": "ts1",
+        "startTime": "08:00",
+        "endTime": "08:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts2",
+        "startTime": "08:30",
+        "endTime": "09:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts3",
+        "startTime": "09:00",
+        "endTime": "09:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts4",
+        "startTime": "09:30",
+        "endTime": "10:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts5",
+        "startTime": "10:00",
+        "endTime": "10:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts6",
+        "startTime": "14:00",
+        "endTime": "14:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts7",
+        "startTime": "14:30",
+        "endTime": "15:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts8",
+        "startTime": "15:00",
+        "endTime": "15:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      }
+    ]
+  },
+  {
+    "id": "sched_doc5_2026-05-09",
+    "doctorId": "doc5",
+    "date": "2026-05-09",
+    "timeSlots": [
+      {
+        "id": "ts1",
+        "startTime": "08:00",
+        "endTime": "08:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts2",
+        "startTime": "08:30",
+        "endTime": "09:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts3",
+        "startTime": "09:00",
+        "endTime": "09:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts4",
+        "startTime": "09:30",
+        "endTime": "10:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts5",
+        "startTime": "10:00",
+        "endTime": "10:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts6",
+        "startTime": "14:00",
+        "endTime": "14:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts7",
+        "startTime": "14:30",
+        "endTime": "15:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts8",
+        "startTime": "15:00",
+        "endTime": "15:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      }
+    ]
+  },
+  {
+    "id": "sched_doc2_2026-05-10",
+    "doctorId": "doc2",
+    "date": "2026-05-10",
+    "timeSlots": [
+      {
+        "id": "ts1",
+        "startTime": "08:00",
+        "endTime": "08:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts2",
+        "startTime": "08:30",
+        "endTime": "09:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts3",
+        "startTime": "09:00",
+        "endTime": "09:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts4",
+        "startTime": "09:30",
+        "endTime": "10:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts5",
+        "startTime": "10:00",
+        "endTime": "10:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts6",
+        "startTime": "14:00",
+        "endTime": "14:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts7",
+        "startTime": "14:30",
+        "endTime": "15:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts8",
+        "startTime": "15:00",
+        "endTime": "15:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      }
+    ]
+  },
+  {
+    "id": "sched_doc4_2026-05-10",
+    "doctorId": "doc4",
+    "date": "2026-05-10",
+    "timeSlots": [
+      {
+        "id": "ts1",
+        "startTime": "08:00",
+        "endTime": "08:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts2",
+        "startTime": "08:30",
+        "endTime": "09:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts3",
+        "startTime": "09:00",
+        "endTime": "09:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts4",
+        "startTime": "09:30",
+        "endTime": "10:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts5",
+        "startTime": "10:00",
+        "endTime": "10:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts6",
+        "startTime": "14:00",
+        "endTime": "14:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts7",
+        "startTime": "14:30",
+        "endTime": "15:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts8",
+        "startTime": "15:00",
+        "endTime": "15:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      }
+    ]
+  },
+  {
+    "id": "sched_doc6_2026-05-10",
+    "doctorId": "doc6",
+    "date": "2026-05-10",
+    "timeSlots": [
+      {
+        "id": "ts1",
+        "startTime": "08:00",
+        "endTime": "08:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts2",
+        "startTime": "08:30",
+        "endTime": "09:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts3",
+        "startTime": "09:00",
+        "endTime": "09:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts4",
+        "startTime": "09:30",
+        "endTime": "10:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts5",
+        "startTime": "10:00",
+        "endTime": "10:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts6",
+        "startTime": "14:00",
+        "endTime": "14:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts7",
+        "startTime": "14:30",
+        "endTime": "15:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts8",
+        "startTime": "15:00",
+        "endTime": "15:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      }
+    ]
+  },
+  {
+    "id": "sched_doc1_2026-05-11",
+    "doctorId": "doc1",
+    "date": "2026-05-11",
+    "timeSlots": [
+      {
+        "id": "ts1",
+        "startTime": "08:00",
+        "endTime": "08:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts2",
+        "startTime": "08:30",
+        "endTime": "09:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts3",
+        "startTime": "09:00",
+        "endTime": "09:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts4",
+        "startTime": "09:30",
+        "endTime": "10:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts5",
+        "startTime": "10:00",
+        "endTime": "10:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts6",
+        "startTime": "14:00",
+        "endTime": "14:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts7",
+        "startTime": "14:30",
+        "endTime": "15:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts8",
+        "startTime": "15:00",
+        "endTime": "15:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      }
+    ]
+  },
+  {
+    "id": "sched_doc3_2026-05-11",
+    "doctorId": "doc3",
+    "date": "2026-05-11",
+    "timeSlots": [
+      {
+        "id": "ts1",
+        "startTime": "08:00",
+        "endTime": "08:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts2",
+        "startTime": "08:30",
+        "endTime": "09:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts3",
+        "startTime": "09:00",
+        "endTime": "09:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts4",
+        "startTime": "09:30",
+        "endTime": "10:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts5",
+        "startTime": "10:00",
+        "endTime": "10:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts6",
+        "startTime": "14:00",
+        "endTime": "14:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts7",
+        "startTime": "14:30",
+        "endTime": "15:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts8",
+        "startTime": "15:00",
+        "endTime": "15:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      }
+    ]
+  },
+  {
+    "id": "sched_doc5_2026-05-11",
+    "doctorId": "doc5",
+    "date": "2026-05-11",
+    "timeSlots": [
+      {
+        "id": "ts1",
+        "startTime": "08:00",
+        "endTime": "08:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts2",
+        "startTime": "08:30",
+        "endTime": "09:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts3",
+        "startTime": "09:00",
+        "endTime": "09:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts4",
+        "startTime": "09:30",
+        "endTime": "10:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts5",
+        "startTime": "10:00",
+        "endTime": "10:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts6",
+        "startTime": "14:00",
+        "endTime": "14:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts7",
+        "startTime": "14:30",
+        "endTime": "15:00",
+        "maxCapacity": 5,
+        "remaining": 5
+      },
+      {
+        "id": "ts8",
+        "startTime": "15:00",
+        "endTime": "15:30",
+        "maxCapacity": 5,
+        "remaining": 5
+      }
+    ]
+  }
+]
