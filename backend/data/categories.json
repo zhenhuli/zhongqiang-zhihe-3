@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "name": "技术",
+    "slug": "tech",
+    "createdAt": 1777942018746
+  },
+  {
+    "id": "2",
+    "name": "生活",
+    "slug": "life",
+    "createdAt": 1777942018746
+  },
+  {
+    "id": "3",
+    "name": "随笔",
+    "slug": "essay",
+    "createdAt": 1777942018746
+  }
+]
